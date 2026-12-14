@@ -1,0 +1,47 @@
+{
+  "friends": [
+    {
+      "firstName": "Agustin",
+      "age": "27",
+      "city": "NYC",
+      "likesCoffee": true,
+      "favoriteMovies": [
+        "Spiderman",
+        "Hail Mary"
+      ],
+      "pet": {
+        "name": "Leo",
+        "type": "Dog",
+        "age": "10",
+        "vaccinated": true
+      }
+    },
+    {
+      "firstName": "Johanna",
+      "age": "24",
+      "city": "NYC",
+      "likesCoffee": true,
+      "favoriteMovies": [
+        "Spiderman",
+        "Hunger Games"
+      ]
+    },
+    {
+      "firstName": "Ryan",
+      "age": "28",
+      "city": "Portland",
+      "likesCoffee": true,
+      "favoriteMovies": [
+        "Marvel",
+        "Marvel",
+        "Marvel"
+      ],
+      "pet": {
+        "name": "TBD",
+        "type": "Dog",
+        "age": "TBD",
+        "vaccinated": true
+      }
+    }
+  ]
+}

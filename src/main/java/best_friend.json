@@ -1,0 +1,13 @@
+{
+  "firstName": "Mana",
+  "age": "TBD",
+  "city": "TBD",
+  "likesCoffee": true,
+  "favoriteMovies": ["Tony", "Kizumonogatari - Part 3", "Challengers", "A Silent Voice"],
+  "pet": {
+    "name": "TBD",
+    "type": "Dog",
+    "age": "TBD",
+    "vaccinated": true
+  }
+}
